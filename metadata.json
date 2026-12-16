@@ -1,0 +1,6 @@
+{
+  "name": "Em Yêu Phường Phước Long",
+  "description": "Trang web học tập kỹ thuật số môn Tự nhiên và Xã hội lớp 1 tích hợp Giáo dục địa phương tại Trường Tiểu học Nguyễn Văn Bá, phường Phước Long, TP. Hồ Chí Minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
